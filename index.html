@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1f30);--card:light-dark(#ffffff,#16304a);--ink:light-dark(#1d4a70,#eef4fb);--soft:light-dark(#4f6b86,#b9cbe0);--rose:light-dark(#f9dde5,#2a3d57);--sky:light-dark(#dfe9f6,#1b3a5c);--deep:light-dark(#1d4a70,#97b4dd);--gold:light-dark(#97b4dd,#f9dde5);--line:light-dark(#e3ebf5,#24425f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0f1f30);--card:light-dark(#ffffff,#16304a);--ink:light-dark(#1d4a70,#eef4fb);--soft:light-dark(#4f6b86,#b9cbe0);--rose:light-dark(#f9dde5,#2a3d57);--sky:light-dark(#dfe9f6,#1b3a5c);--deep:light-dark(#1d4a70,#97b4dd);--gold:light-dark(#97b4dd,#f9dde5);--line:light-dark(#e3ebf5,#24425f)}
+:root,:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.1;margin:0 0 .4em;font-weight:600}h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700}h2{font-size:clamp(30px,4.5vw,44px)}
@@ -27,7 +27,7 @@ h1,h2,h3{line-height:1.1;margin:0 0 .4em;font-weight:600}h1,h2{font-family:"Corm
 <style>
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
-.logo{display:block}.logo img{height:40px;display:block}:root[data-theme=dark] .logo img,:root[data-theme=dark] footer img{filter:brightness(0) invert(1)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo img,:root:not([data-theme=light]) footer img{filter:brightness(0) invert(1)}}
+.logo{display:block}.logo img{height:40px;display:block}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}nav ul a{color:var(--ink);text-decoration:none;font-weight:500}
 .acts{display:flex;gap:10px;flex-wrap:wrap}
 @media(max-width:640px){nav ul{display:none}}
